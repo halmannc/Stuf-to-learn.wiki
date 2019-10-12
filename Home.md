@@ -1,4 +1,9 @@
-Welcome to the Stuf-to-learn wiki!
+# Major learning goals
+
+- Can I code online here?
+- Can I access it on a mobile?
+
+
 
 # This is my first headline
 
@@ -17,6 +22,6 @@ or <https://github.com/>
 
 ![My Unicorn](https://github.com/unicorn.png)
 
-And that is a picture.
+And that is a picture linked from the web.
 
 ---
